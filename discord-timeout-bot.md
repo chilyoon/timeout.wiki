@@ -30,8 +30,10 @@ korean_three = ['','ㄱ','ㄲ','ㄳ','ㄴ','ㄵ','ㄶ','ㄷ','ㄹ','ㄺ',
 ```
 [WDLD.txt](https://github.com/chilyoon/timeout/blob/main/WDLD.txt)에있는 비속어 리스트에 해당되는 비속어를 입력하게 되면 필터링에 걸쳐지게 된다.   
 입력 받은 문자들을 위와 같이 단어를 하나씩 분해하여 탐색하기 때문에 우회적인 단어 입력들도 탐지가 가능하다.
-
+* 우회적인 단어 입력 탐지 
+  
 ![image](https://user-images.githubusercontent.com/102271634/169301684-dc2e6d9b-b9ae-4c58-8b72-06bbd5dc6591.png)
+
 
 # 2. 프로그램 실행 방법
 ## 2.1 디스코드 봇 생성 방법
