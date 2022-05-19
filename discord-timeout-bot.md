@@ -17,6 +17,21 @@
 
 ![status1](https://github.com/chilyoon/timeout/blob/main/image/timeout%20status1.PNG)
 ![status2](https://github.com/chilyoon/timeout/blob/main/image/timeout%20status2.PNG)
+## 1.2 비속어 필터링 기능
+[word_decection.py](https://github.com/chilyoon/timeout/blob/main/word_detection.py)에서 실행되며
+```
+korean_one = ['ㄱ','ㄲ','ㄴ','ㄷ','ㄸ','ㄹ','ㅁ','ㅂ','ㅃ','ㅅ',
+              'ㅆ','ㅇ','ㅈ','ㅉ','ㅊ','ㅋ','ㅌ','ㅍ','ㅎ']
+korean_two = ['ㅏ','ㅐ','ㅑ','ㅒ','ㅓ','ㅔ','ㅕ','ㅖ','ㅗ','ㅘ',
+              'ㅙ','ㅚ','ㅛ','ㅜ','ㅝ','ㅞ','ㅟ','ㅠ','ㅡ','ㅢ','ㅣ']
+korean_three = ['','ㄱ','ㄲ','ㄳ','ㄴ','ㄵ','ㄶ','ㄷ','ㄹ','ㄺ',
+                'ㄻ','ㄼ','ㄽ','ㄾ','ㄿ','ㅀ','ㅁ','ㅂ','ㅄ','ㅅ',
+                'ㅆ','ㅇ','ㅈ','ㅊ','ㅋ','ㅌ','ㅍ','ㅎ']
+```
+[WDLD.txt](https://github.com/chilyoon/timeout/blob/main/WDLD.txt)에있는 비속어 리스트에 해당되는 비속어를 입력하게 되면 필터링에 걸쳐지게 된다.   
+입력 받은 문자들을 위와 같이 단어를 하나씩 분해하여 탐색하기 때문에 우회적인 단어 입력들도 탐지가 가능하다.
+
+![image](https://user-images.githubusercontent.com/102271634/169301684-dc2e6d9b-b9ae-4c58-8b72-06bbd5dc6591.png)
 
 # 2. 프로그램 실행 방법
 ## 2.1 디스코드 봇 생성 방법
@@ -32,7 +47,7 @@
 # 3. 추가 설정 기능
 ## 3.1 타임아웃 시간 변경 방법
 추후 추가 예정
-## 3.2 비속어 리스트 추가/제거 방법 설명
+## 3.2 비속어 리스트 추가/제거 방법
 추후 추가 예정
 
 # 4. 프로그램 실행 화면
@@ -42,7 +57,7 @@
 ```
 1. 디스코드 서버 관리자는 비속어 필터링이 되어도 타임아웃이 적용되지 않는다.
 2. token.txt 파일이 없으면 실행이 안되니 반드시 생성해야 한다.
-3. token 번호로 실행하는 거기 때문에 token 번호는 절대 외부에 노출되면 안 된다.
+3. token 번호를 외부에 노출하게되면 다른 사람들도 봇을 수정할 수 있으니 주의할 것.
 ```
 
 # 6. 사용 소스
